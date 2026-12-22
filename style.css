@@ -22,7 +22,8 @@ nav a{color:#fff;display:inline-block;padding:.6rem .9rem}
 .card img{aspect-ratio:3/2;object-fit:cover}.card h2 a{color:inherit}.card p+p{margin-top:.75rem}.card a{color:#2f5f89}
 .pot{max-width:17rem;margin-inline:auto}.cap{font-size:.95rem}
 section ol{margin:0;padding-left:1.25rem}
-.btns{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center;margin-top:1rem}
-.btns .btn{margin:0;border:2px solid #fff}
-.btn.line{background:transparent;color:#fff}
-.btn:focus-visible{outline-color:#fff}
+.cvpage{background:#e9edf2}.cvpage main{padding:1.25rem .75rem 2.5rem;max-width:56rem}
+.bar{position:sticky;top:0;z-index:2;background:var(--navy);display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;justify-content:center;align-items:center;padding:.6rem .75rem}
+.bar a:not(.btn){color:#fff;padding:.5rem}.bar .btn{margin:0;padding:.45rem 1.2rem}.bar a:focus-visible{outline-color:#fff}
+.sheet{position:relative;background:#fff;box-shadow:0 1px 6px #0003}.sheet img{margin:0}.sheet a{position:absolute}.sheet a:hover{background:#41739e2e}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
