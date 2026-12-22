@@ -19,7 +19,7 @@ a:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 nav{background:var(--navy);text-align:center}
 nav a{color:#fff;display:inline-block;padding:.6rem .9rem}
 .btn{display:inline-block;background:#fff;color:var(--navy);font-weight:700;padding:.6rem 1.4rem;border-radius:6px;text-decoration:none;margin-top:1rem}
-.card img{aspect-ratio:3/2;object-fit:cover}.card h2 a{color:inherit}.card p+p{margin-top:.75rem}.card a{color:#2f5f89}
+.card img{aspect-ratio:1197/861;object-fit:cover}.card h2 a{color:inherit}.card p+p{margin-top:.75rem}.card a{color:#2f5f89}
 .pot{max-width:17rem;margin-inline:auto}.cap{font-size:.95rem}
 section ol{margin:0;padding-left:1.25rem}
 .cvpage{background:#e9edf2}.cvpage main{padding:1.25rem .75rem 2.5rem;max-width:56rem}
