@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>The Autonomy of a Plant | Sasha Benzazon</title>
+<meta name="description" content="A plant pot that measures the soil and waters itself. Winner of the Vanier College Science and Technology Award.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>The Autonomy of a Plant</h1>
+<p>Sasha Benzazon and Allan Hoffman. Vanier College Science and Technology Award.</p>
+<p>Montreal Regional Science and Technology Fair 2023, Herzliah High School</p>
+</header>
+<nav><a href="./">Home</a><a href="hovercraft.html">Hovercraft</a><a href="plant.html">Self-watering pot</a><a href="Sasha_Benzazon_CV.pdf">My CV</a></nav>
+<main>
+<p class="intro">A pot that waters itself. It measures the soil, waters the plant only when it needs it, and shows live readings on a phone.</p>
+<div class="two">
+<section><h2>Built and tested</h2><img src="img/basil.jpg" width="1000" height="668" alt="The finished pot beside a basil plant"><p>The finished pot beside the basil we tested it with. The water tank wraps around the plant, so everything fits in one pot, 19 cm tall and 18 cm wide.</p></section>
+<section><h2>Why it matters</h2><p>Many automatic waterers run on a timer, which can drown a plant. Ours responds to the soil, and the code can be adjusted for different plants. Busy people can keep plants healthy without having to remember to water them.</p></section>
+</div>
+<div class="two">
+<section><h2>The final design</h2><img src="img/pot.jpg" width="900" height="1830" alt="Exploded drawing of the pot: watering ring, plant holder, water tube, water tank and base" class="pot"><p>From top to bottom: the ring that waters the soil, the plant holder, the water tank, and the base that holds the pump and electronics.</p></section>
+<section><h2>How it works</h2><img src="img/inside.jpg" width="800" height="692" alt="The ESP32, relay, pump and wiring inside the base"><ol><li>Sensors measure soil moisture, air humidity and temperature.</li><li>An ESP32 microcontroller compares the soil with what the plant needs.</li><li>If the soil is too dry, a relay turns on the pump. If not, the pump stays off.</li><li>The Blynk phone app shows every reading and has a button to water by hand.</li></ol></section>
+</div>
+<div class="three">
+<section><h2>Year one</h2><img src="img/year1.jpg" width="885" height="663" alt="The first version, a pump and water container in a frame"><p>An Arduino Nano and pump in a frame beside an orchid.</p></section>
+<section><h2>First redesign</h2><img src="img/cube.jpg" width="600" height="640" alt="Drawing of the square redesign"><p>One piece, but with too little room for water.</p></section>
+<section><h2>At the regional fair</h2><img src="img/booth2.jpg" width="876" height="586" alt="Our booth, number 160, at the Montreal Regional Science and Technology Fair"><p>The final round pot, with a bigger water tank, at booth 160.</p></section>
+</div>
+</main>
+<footer><a href="plant.pdf">Poster</a><a href="Sasha_Benzazon_CV.pdf">My CV</a><a href="mailto:sasha.benzazon@gmail.com">Email</a><a href="https://www.linkedin.com/in/sasha-benzazon">LinkedIn</a></footer>
+</body>
+</html>
