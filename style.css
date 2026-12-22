@@ -22,3 +22,7 @@ nav a{color:#fff;display:inline-block;padding:.6rem .9rem}
 .card img{aspect-ratio:3/2;object-fit:cover}.card h2 a{color:inherit}.card p+p{margin-top:.75rem}.card a{color:#2f5f89}
 .pot{max-width:17rem;margin-inline:auto}.cap{font-size:.95rem}
 section ol{margin:0;padding-left:1.25rem}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center;margin-top:1rem}
+.btns .btn{margin:0;border:2px solid #fff}
+.btn.line{background:transparent;color:#fff}
+.btn:focus-visible{outline-color:#fff}
